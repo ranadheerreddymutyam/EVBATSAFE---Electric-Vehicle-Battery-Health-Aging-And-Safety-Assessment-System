@@ -393,7 +393,3 @@ npm run build
 > 3. **Non-Universal Claims**: The system makes no claim of universal certification, guaranteed warranty extension, or absolute cell life prediction without direct hardware-in-the-loop laboratory calibration.
 
 ---
-
-**Developed for**: Smart India Hackathon (SIH 2026) • Powertrain Software Engineering (PSE)  
-**License**: MIT Academic & Engineering Evaluation License  
-**Authors**: Team EV-BATSAFE
